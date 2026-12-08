@@ -28,7 +28,7 @@ tailscale up
     - Klikk på treprikker-menyen (`...`) ved Proxmox-noden og velg **Share...**.
     - Send en delingslenke til din **private Tailscale-bruker** (slik at du kan administrere noden fra dine egne enheter uten å bytte konto).
     - Generer og send delingslenker til **elevene**.
-4. **Unngå Subnet Routing:** Ikke aktiver `--advertise-routes` på denne noden. Da får elevene kun tilgang til selve Proxmox-grensesnittet (`[https://100.](https://100.)x.y.z:8006`) og kan ikke nå skolens lokalnett.
+4. **Unngå Subnet Routing:** Ikke aktiver `--advertise-routes` på denne noden. Da får elevene kun tilgang til selve Proxmox-grensesnittet `https://100.x.y.z:8006` og kan ikke nå skolens lokalnett.
 
 _Verifisering:_ Når en elev har installert Tailscale hjemme og godtatt delingslenken, kommer de rett inn på innloggingsskjermen til Proxmox via nodens Tailscale-IP `https://100.x.y.z:8006`.
 
